@@ -20,6 +20,7 @@ Software company from **Estonia (EU)**. We build our own SaaS products and free 
 
 **Logistics**
 - [Loading meter (LDM) calculator](https://ultratechai.github.io/ldm-calculator/) — pallets → LDM, trailer fill, weight check (EN/RU/AZ) · [source](https://github.com/ultratechai/ldm-calculator)
+- [CBM & chargeable weight calculator](https://ultratechai.github.io/cbm-calculator/) — road, air, express, sea LCL (EN/RU/AZ) · [source](https://github.com/ultratechai/cbm-calculator)
 - [Road freight document checklist (CMR)](https://ultratechai.github.io/freight-document-checklist/) · [source](https://github.com/ultratechai/freight-document-checklist)
 
 **Salons**
